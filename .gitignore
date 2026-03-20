@@ -1,0 +1,8 @@
+
+# environment in this project
+myenv
+***/_pycache_
+**/*.zip
+**/*.tmp
+# most common environment names
+.env
